@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="daycount"
+version="1.0.0"
+displayName="Day Count HUD"
+authors="RACHAPUNG"
+description='''
+Simple Thai Day & Time HUD using Layiji Sarangheyo font. Press H to toggle.
+'''
+
+[[dependencies.daycount]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.daycount]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "daycount:layiji_sarangheyo.ttf",
+      "shift": [0, 0],
+      "size": 12.0,
+      "oversample": 2.0
+    }
+  ]
+}
