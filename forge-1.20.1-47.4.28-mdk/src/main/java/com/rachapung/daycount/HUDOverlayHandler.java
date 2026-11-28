@@ -1,5 +1,6 @@
 package com.rachapung.daycount;
 
+import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
@@ -39,13 +40,17 @@ public class HUDOverlayHandler {
 
         GuiGraphics guiGraphics = event.getGuiGraphics();
         Font font = mc.font;
+        PoseStack pose = guiGraphics.pose();
 
-        int x = 10;
-        int y = 10;
+        pose.pushPose();
+        pose.translate(12, 12, 0);
+        pose.scale(KeyMappingHandler.hudScale, KeyMappingHandler.hudScale, 1.0f);
 
         // วันที่: สีขาว
-        guiGraphics.drawString(font, dayComponent, x, y, 0xFFFFFF, true);
+        guiGraphics.drawString(font, dayComponent, 0, 0, 0xFFFFFF, true);
         // เวลา: สีแดง
-        guiGraphics.drawString(font, timeComponent, x, y + 14, 0xFF3333, true);
+        guiGraphics.drawString(font, timeComponent, 0, 14, 0xFF3333, true);
+
+        pose.popPose();
     }
 }
